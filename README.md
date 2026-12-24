@@ -32,7 +32,7 @@ Full-Stack Developer • AI & Machine Learning Undergraduate • Competitive Pro
 
 # 👨‍💻 About Me
 
-🎓 3rd Year B.Tech Student specializing in **Artificial Intelligence & Machine Learning**
+🎓 4th Year B.Tech Student specializing in **Artificial Intelligence & Machine Learning**
 
 💻 Passionate about
 
